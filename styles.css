@@ -1,0 +1,48 @@
+/* --- 全体の枠 --- */
+#gso-wrapper {
+  position: fixed; bottom: 20px; right: 20px;
+  z-index: 999999; font-family: sans-serif; color: #333;
+}
+
+/* --- 小さな歯車ボタン --- */
+#gso-toggle {
+  background: #ffffff; border: 2px solid #4285f4; border-radius: 50%;
+  width: 40px; height: 40px; font-size: 20px;
+  display: flex; justify-content: center; align-items: center;
+  cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-left: auto;
+}
+#gso-toggle:hover { background: #f1f3f4; }
+
+/* --- 設定パネル --- */
+#gso-panel {
+  display: none; background: #ffffff; border: 2px solid #4285f4;
+  border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  padding: 15px; width: 280px; margin-bottom: 10px;
+}
+#gso-panel.open { display: block; }
+
+/* --- 中身のデザイン --- */
+#gso-panel h3 { margin: 0 0 10px 0; font-size: 14px; color: #4285f4; }
+.gso-switch-box { margin-bottom: 8px; font-size: 13px; }
+.gso-switch-box label { cursor: pointer; }
+
+/* --- Tips（カンペ）エリアをスクロール可能に --- */
+.gso-tips-area {
+  margin-top: 10px; padding-top: 10px; border-top: 1px dashed #ccc;
+  max-height: 180px; /* 長すぎる場合はスクロールバーが出る */
+  overflow-y: auto;
+}
+.gso-btn {
+  background: #f1f3f4; border: 1px solid #dadce0; border-radius: 4px;
+  padding: 6px 8px; margin-top: 5px; cursor: pointer; display: block; width: 100%;
+  font-size: 12px; text-align: left;
+}
+.gso-btn:hover { background: #e8eaed; border-color: #4285f4;}
+.gso-reload-btn {
+  background: #4285f4; color: white; border: none; font-weight: bold;
+  text-align: center; margin-top: 10px; padding: 8px;
+}
+.gso-reload-btn:hover { background: #3367d6; }
+
+/* --- 広告を消すCSS --- */
+body.gso-hide-ads #tads, body.gso-hide-ads #tadsb, body.gso-hide-ads .uEierd { display: none !important; }

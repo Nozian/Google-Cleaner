@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Google検索スッキリ改造ツール",
+  "version": "1.0",
+  "description": "邪魔な機能を消し、検索を快適にする自分専用のツールです。",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/search*",
+        "*://www.google.co.jp/search*"
+      ],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
